@@ -25,16 +25,17 @@
   Agentville
 </h2>
 
-**Watch Claude Code work inside a 3D city built from your code.** For VS Code, Cursor and Windsurf.
+**Watch Claude Code work inside a 3D city built from your code.** For VS Code, with **more than 1,000 downloads** on Open VSX.
 
 <p align="center">
   <a href="https://fguerreir0.github.io/agentville/">
-    <img src="https://raw.githubusercontent.com/FGuerreir0/agentville/main/docs/media/demo.gif" alt="Claude and its subagents walking the streets of a city built from a real repo">
+    <img src="https://raw.githubusercontent.com/FGuerreir0/agentville/main/docs/media/christmas.gif" alt="The Christmas theme: a giant tree in the middle of the city, twinkling lights, snow falling over buildings outlined in fairy lights">
   </a>
 </p>
 
 Your folders become districts and your files become buildings. While Claude Code works, you see it walk to each file it reads, light up each file it edits and run commands at the bank. Subagents get their own colored orbs, and when Claude needs your permission it turns amber with a **!**, so you never miss it.
 
+- **Three themes:** Midnight, Miami, and Christmas, with a giant tree in the middle of the city that the agents gather around.
 - **Two views:** an editor tab with a chat beside the city, or a minimap in the Explorer for Claude Code sessions you run in a terminal.
 - **A chat beside the city:** pick the model and mode, approve edits with a diff, and see the time, tokens and cost of every run. It runs on your own Anthropic API key.
 - **Private:** your code never leaves your machine. The plugin sends only file paths and tool names.
@@ -42,13 +43,14 @@ Your folders become districts and your files become buildings. While Claude Code
 
 <p>
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Agentville on Open VSX" src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
+  <a href="https://open-vsx.org/extension/fguerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=downloads&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Agentville downloads on Open VSX" src="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=downloads&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="https://fguerreir0.github.io/agentville/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/See%20it%20in%20action-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="See it in action" src="https://img.shields.io/badge/See%20it%20in%20action-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="https://github.com/FGuerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/FGuerreir0/agentville?label=stars&logo=github&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="GitHub stars" src="https://img.shields.io/github/stars/FGuerreir0/agentville?label=stars&logo=github&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
 </p>
 
-**Get it:** in Cursor, Windsurf or VSCodium, search for **Agentville** in the Extensions view. In VS Code, download the `.vsix` from [Open VSX](https://open-vsx.org/extension/fguerreir0/agentville) and use **Install from VSIX…** in the Extensions view until the Marketplace listing is live ([full steps](https://github.com/FGuerreir0/agentville#install)).
+**Get it:** download the `.vsix` from [Open VSX](https://open-vsx.org/extension/fguerreir0/agentville) and use **Install from VSIX…** in VS Code's Extensions view until the Marketplace listing is live ([full steps](https://github.com/FGuerreir0/agentville#install)).
 
-<sub>Free for a week of use, then €2,99 once. No subscription.</sub>
+<sub>Free for a week of use, then €0,99 once. No subscription.</sub>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
 
