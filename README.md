@@ -43,7 +43,7 @@ Folders become districts and files become buildings. Claude walks the streets as
   <a href="https://github.com/FGuerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/FGuerreir0/agentville?label=stars&logo=github&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="GitHub stars" src="https://img.shields.io/github/stars/FGuerreir0/agentville?label=stars&logo=github&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
 </p>
 
-<sub>Free for a week, then €0,99 once. [How to install](https://github.com/FGuerreir0/agentville#install).</sub>
+<sub>Free, for good. Pro (more themes, the close-up, the chat) is €0,99 once. [How to install](https://github.com/FGuerreir0/agentville#install).</sub>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
 
