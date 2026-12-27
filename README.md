@@ -8,7 +8,7 @@
 
 <p align="center">
   Five years shipping production software at <a href="https://tradingeconomics.com">Trading Economics</a>.<br>
-  On the side: tools for developers who work with AI coding agents, and online courses that teach kids to code.
+  On the side: developer tools for AI coding agents and software security, and online courses that teach kids coding and music.
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://www.linkedin.com/in/fabiofsguerreiro/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-_?logo=linkedin&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-_?logo=linkedin&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="#agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Agentville-_?logo=threedotjs&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Agentville" src="https://img.shields.io/badge/Agentville-_?logo=threedotjs&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="#ghostimport"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ghostimport-_?logo=npm&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="ghostimport" src="https://img.shields.io/badge/ghostimport-_?logo=npm&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
+  <a href="#quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/quantumsafe-_?logo=letsencrypt&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="quantumsafe" src="https://img.shields.io/badge/quantumsafe-_?logo=letsencrypt&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="#ensinarmais"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EnsinarMais-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3QgeD0iMiIgeT0iMjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iI2U4NzkxYSIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMSIgd2lkdGg9IjgiIGhlaWdodD0iMjAiIHJ4PSIyIiBmaWxsPSIjNmQ0ZmUwIi8+CiAgPHJlY3QgeD0iMjIiIHk9IjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiByeD0iMiIgZmlsbD0iIzBjOGE3ZCIvPgo8L3N2Zz4K"><img alt="EnsinarMais" src="https://img.shields.io/badge/EnsinarMais-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3QgeD0iMiIgeT0iMjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iI2U4NzkxYSIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMSIgd2lkdGg9IjgiIGhlaWdodD0iMjAiIHJ4PSIyIiBmaWxsPSIjNmQ0ZmUwIi8+CiAgPHJlY3QgeD0iMjIiIHk9IjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiByeD0iMiIgZmlsbD0iIzBjOGE3ZCIvPgo8L3N2Zz4K"></picture></a>
 </p>
 
@@ -73,6 +74,32 @@ $ npx ghostimport
 </p>
 
 > **It already found a real one.** Lovable's project template imported `lovable-agent-playwright-config`, a package nobody had published, in **404 public repos**. I reported it privately and Lovable reserved the name 16 days later. [Field report →](https://fguerreir0.github.io/ghostimport/research/)
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
+
+<h2 id="quantumsafe">
+  <img src="https://raw.githubusercontent.com/FGuerreir0/quantumsafe/main/docs/favicon.svg" width="32" alt="" align="top">
+  quantumsafe
+</h2>
+
+**Finds the cryptography in your code that quantum computers will break, and tells you what to move to.**
+
+RSA, ECDSA, ECDH, Ed25519 and Diffie-Hellman all fall to a large enough quantum computer, and traffic recorded today can be decrypted later. quantumsafe points each finding to the NIST post-quantum replacements (ML-KEM, ML-DSA, SLH-DSA), with zero runtime dependencies: as a CLI, a GitHub Action, an MCP server or a Claude Code plugin.
+
+```console
+$ npx quantumsafe
+
+# HIGH    key exchange and encryption: harvest now, decrypt later
+
+src/auth.ts:6:24: ECDH key exchange (crypto.createECDH)
+    → Move to ML-KEM-768, ideally as the hybrid X25519MLKEM768
+```
+
+<p>
+  <a href="https://www.npmjs.com/package/quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/v/quantumsafe?label=npm&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="quantumsafe on npm" src="https://img.shields.io/npm/v/quantumsafe?label=npm&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
+  <a href="https://fguerreir0.github.io/quantumsafe/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Why%20it%20matters%20now-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Why it matters now" src="https://img.shields.io/badge/Why%20it%20matters%20now-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
+  <a href="https://github.com/FGuerreir0/quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/FGuerreir0/quantumsafe?label=stars&logo=github&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="GitHub stars" src="https://img.shields.io/github/stars/FGuerreir0/quantumsafe?label=stars&logo=github&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
+</p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
 
