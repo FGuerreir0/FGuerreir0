@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="228" viewBox="0 0 800 228" role="img" aria-label="ghostimport catching a package that does not exist and a typo of axios">
+<style>
+@keyframes r0 { 0%, 4.29% { transform: translateX(0) } 10.71%, 94% { transform: translateX(138.0px) } 100% { transform: translateX(0) } }
+.r0 { animation: r0 14s steps(15, end) infinite }
+@keyframes p0 { 0%, 4.21% { opacity: 0 } 4.29%, 94% { opacity: 1 } 100% { opacity: 0 } }
+.p0 { animation: p0 14s step-end infinite }
+@keyframes r1 { 0%, 14.29% { transform: translateX(0) } 14.64%, 94% { transform: translateX(12.0px) } 100% { transform: translateX(0) } }
+.r1 { animation: r1 14s steps(1, end) infinite }
+@keyframes p1 { 0%, 14.21% { opacity: 0 } 14.29%, 94% { opacity: 1 } 100% { opacity: 0 } }
+.p1 { animation: p1 14s step-end infinite }
+@keyframes r2 { 0%, 16.43% { transform: translateX(0) } 16.79%, 94% { transform: translateX(398.4px) } 100% { transform: translateX(0) } }
+.r2 { animation: r2 14s steps(1, end) infinite }
+@keyframes p2 { 0%, 16.36% { opacity: 0 } 16.43%, 94% { opacity: 1 } 100% { opacity: 0 } }
+.p2 { animation: p2 14s step-end infinite }
+@keyframes r3 { 0%, 18.57% { transform: translateX(0) } 18.93%, 94% { transform: translateX(600.0px) } 100% { transform: translateX(0) } }
+.r3 { animation: r3 14s steps(1, end) infinite }
+@keyframes p3 { 0%, 18.50% { opacity: 0 } 18.57%, 94% { opacity: 1 } 100% { opacity: 0 } }
+.p3 { animation: p3 14s step-end infinite }
+@keyframes r4 { 0%, 20.71% { transform: translateX(0) } 21.07%, 94% { transform: translateX(297.6px) } 100% { transform: translateX(0) } }
+.r4 { animation: r4 14s steps(1, end) infinite }
+@keyframes p4 { 0%, 20.64% { opacity: 0 } 20.71%, 94% { opacity: 1 } 100% { opacity: 0 } }
+.p4 { animation: p4 14s step-end infinite }
+@keyframes r5 { 0%, 22.86% { transform: translateX(0) } 23.21%, 94% { transform: translateX(415.2px) } 100% { transform: translateX(0) } }
+.r5 { animation: r5 14s steps(1, end) infinite }
+@keyframes p5 { 0%, 22.79% { opacity: 0 } 22.86%, 94% { opacity: 1 } 100% { opacity: 0 } }
+.p5 { animation: p5 14s step-end infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } [class^="r"] { display: none } }
+</style>
+<rect x=".5" y=".5" width="799" height="227" rx="12" fill="#F2F0EA" stroke="#DEDBD2"/>
+<circle cx="22" cy="20" r="5" fill="#DEDBD2"/><circle cx="40" cy="20" r="5" fill="#DEDBD2"/><circle cx="58" cy="20" r="5" fill="#DEDBD2"/>
+<rect x="0" y="38" width="800" height="1" fill="#DEDBD2"/>
+<g class="p0"><text x="28" y="62" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#B8913A">$ </tspan><tspan fill="#0E0E0C">npx ghostimport</tspan></text><rect class="r0" x="44.8" y="46" width="142.0" height="24" fill="#F2F0EA"/></g>
+<g class="p1"><text x="28" y="86" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#5C5A54"></tspan></text><rect class="r1" x="28.0" y="70" width="16.0" height="24" fill="#F2F0EA"/></g>
+<g class="p2"><text x="28" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#CE2C31">  ✗ react-server-fetch   does not exist on npm</tspan></text><rect class="r2" x="28.0" y="94" width="402.4" height="24" fill="#F2F0EA"/></g>
+<g class="p3"><text x="28" y="134" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#5C5A54">    ↳ unregistered: anyone could claim it with a malicious postinstall</tspan></text><rect class="r3" x="28.0" y="118" width="604.0" height="24" fill="#F2F0EA"/></g>
+<g class="p4"><text x="28" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#CE2C31">  ✗ axois                high risk</tspan></text><rect class="r4" x="28.0" y="142" width="301.6" height="24" fill="#F2F0EA"/></g>
+<g class="p5"><text x="28" y="182" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#5C5A54">    ↳ 1-2 characters from 'axios': likely a typo</tspan></text><rect class="r5" x="28.0" y="166" width="419.2" height="24" fill="#F2F0EA"/></g>
+</svg>

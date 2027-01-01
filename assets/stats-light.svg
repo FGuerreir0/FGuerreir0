@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-label="7,841 downloads across Agentville, ghostimport and quantumsafe">
+<style>
+@keyframes rise { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+.cell { animation: rise .8s ease-out both }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect x=".5" y=".5" width="799" height="189" rx="14" fill="#F2F0EA" stroke="#DEDBD2"/>
+<text x="28" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0E0E0C">7,841 downloads <tspan fill="#5C5A54" font-weight="400">across three open tools</tspan></text>
+<text x="772" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#5C5A54">updated 1 Jan 2027</text>
+<rect x="267" y="66" width="1" height="106" fill="#DEDBD2"/><rect x="533" y="66" width="1" height="106" fill="#DEDBD2"/>
+<g class="cell" style="animation-delay:0s">
+  <text x="28" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#5C5A54" letter-spacing="1">AGENTVILLE</text>
+  <text x="28" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0E0E0C">1,552</text>
+  <text x="28" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C5A54">v1.2.0 on Open VSX + Marketplace</text>
+  
+</g>
+<g class="cell" style="animation-delay:0.15s">
+  <text x="295" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#5C5A54" letter-spacing="1">GHOSTIMPORT</text>
+  <text x="295" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0E0E0C">4,703</text>
+  <text x="295" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C5A54">727 in the last 30 days</text>
+  <polyline points="295.0,169.5 302.1,165.1 309.3,166.8 316.4,158.2 323.5,169.2 330.6,163.2 337.8,169.0 344.9,168.1 352.0,168.4 359.1,167.9 366.3,164.0 373.4,164.0 380.5,148.0 387.6,170.1 394.8,162.9 401.9,165.1 409.0,161.2 416.1,168.1 423.3,168.1 430.4,167.3 437.5,168.1 444.7,168.4 451.8,167.3 458.9,165.4 466.0,162.1 473.2,162.6 480.3,167.0 487.4,162.1 494.5,168.1 501.7,164.0" fill="none" stroke="#B8913A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="295,172 295.0,169.5 302.1,165.1 309.3,166.8 316.4,158.2 323.5,169.2 330.6,163.2 337.8,169.0 344.9,168.1 352.0,168.4 359.1,167.9 366.3,164.0 373.4,164.0 380.5,148.0 387.6,170.1 394.8,162.9 401.9,165.1 409.0,161.2 416.1,168.1 423.3,168.1 430.4,167.3 437.5,168.1 444.7,168.4 451.8,167.3 458.9,165.4 466.0,162.1 473.2,162.6 480.3,167.0 487.4,162.1 494.5,168.1 501.7,164.0 501.6666666666667,172" fill="#B8913A" opacity=".12"/>
+</g>
+<g class="cell" style="animation-delay:0.3s">
+  <text x="561" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#5C5A54" letter-spacing="1">QUANTUMSAFE</text>
+  <text x="561" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0E0E0C">1,586</text>
+  <text x="561" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C5A54">1,586 in the last 30 days</text>
+  <polyline points="561.0,172.0 568.1,172.0 575.3,172.0 582.4,172.0 589.5,172.0 596.6,153.5 603.8,157.2 610.9,169.9 618.0,169.5 625.1,171.1 632.3,171.1 639.4,171.2 646.5,169.6 653.6,171.3 660.8,170.7 667.9,170.9 675.0,171.1 682.1,171.1 689.3,171.5 696.4,171.6 703.5,170.8 710.7,170.2 717.8,169.9 724.9,153.3 732.0,150.5 739.2,148.0 746.3,166.8 753.4,167.3 760.5,168.8 767.7,170.3" fill="none" stroke="#B8913A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="561,172 561.0,172.0 568.1,172.0 575.3,172.0 582.4,172.0 589.5,172.0 596.6,153.5 603.8,157.2 610.9,169.9 618.0,169.5 625.1,171.1 632.3,171.1 639.4,171.2 646.5,169.6 653.6,171.3 660.8,170.7 667.9,170.9 675.0,171.1 682.1,171.1 689.3,171.5 696.4,171.6 703.5,170.8 710.7,170.2 717.8,169.9 724.9,153.3 732.0,150.5 739.2,148.0 746.3,166.8 753.4,167.3 760.5,168.8 767.7,170.3 767.6666666666667,172" fill="#B8913A" opacity=".12"/>
+</g>
+</svg>

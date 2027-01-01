@@ -14,6 +14,18 @@
   <a href="#ensinarmais"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EnsinarMais-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3QgeD0iMiIgeT0iMjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iI2U4NzkxYSIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMSIgd2lkdGg9IjgiIGhlaWdodD0iMjAiIHJ4PSIyIiBmaWxsPSIjNmQ0ZmUwIi8+CiAgPHJlY3QgeD0iMjIiIHk9IjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiByeD0iMiIgZmlsbD0iIzBjOGE3ZCIvPgo8L3N2Zz4K"><img alt="EnsinarMais" src="https://img.shields.io/badge/EnsinarMais-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3QgeD0iMiIgeT0iMjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iI2U4NzkxYSIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMSIgd2lkdGg9IjgiIGhlaWdodD0iMjAiIHJ4PSIyIiBmaWxsPSIjNmQ0ZmUwIi8+CiAgPHJlY3QgeD0iMjIiIHk9IjEiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiByeD0iMiIgZmlsbD0iIzBjOGE3ZCIvPgo8L3N2Zz4K"></picture></a>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Downloads of Agentville, ghostimport and quantumsafe, updated daily"></picture></p>
+
+### Now
+
+<!-- now:start -->
+- **Latest release:** [Agentville 1.2.0](https://open-vsx.org/extension/fguerreir0/agentville), 5 days ago
+- **Busiest repo this week:** [quantumsafe](https://github.com/FGuerreir0/quantumsafe), 5 commits
+- **Last push:** [Portfolio.V3](https://github.com/FGuerreir0/Portfolio.V3), 3 days ago
+
+<sub>Updated daily by a GitHub Action.</sub>
+<!-- now:end -->
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
 
 <h2 id="agentville">
@@ -21,7 +33,7 @@
   Agentville
 </h2>
 
-**Watch Claude Code work inside a 3D city built from your code.** A VS Code extension with **more than 1,000 downloads** on Open VSX.
+**Watch Claude Code work inside a 3D city built from your code.** A VS Code extension with **more than 1,500 downloads**.
 
 Folders become districts, files become buildings, and Claude walks the streets as it works. Your code never leaves your machine.
 
@@ -48,6 +60,8 @@ Agents invent package names and attackers register them (*slopsquatting*). ghost
   <a href="https://hackerone.com/lovable-vdp/thanks"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Credited%20by%20Lovable%20on%20HackerOne%20%C2%B7%202026-_?logo=hackerone&style=for-the-badge&color=D9B45A&labelColor=D9B45A&logoColor=0E0E0C"><img alt="Credited by Lovable on HackerOne, 2026" src="https://img.shields.io/badge/Credited%20by%20Lovable%20on%20HackerOne%20%C2%B7%202026-_?logo=hackerone&style=for-the-badge&color=6E5112&labelColor=6E5112&logoColor=FAFAF8"></picture></a>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-ghostimport-dark.svg"><img src="assets/terminal-ghostimport-light.svg" width="100%" alt="ghostimport catching a package that does not exist and a typo of axios"></picture></p>
+
 > **It found a real one:** an unpublished package imported by **404 public repos** built from Lovable's template. [Field report →](https://fguerreir0.github.io/ghostimport/research/)
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
@@ -60,6 +74,8 @@ Agents invent package names and attackers register them (*slopsquatting*). ghost
 **Finds the cryptography in your code that quantum computers will break, and tells you what to move to.**
 
 RSA, ECDSA, ECDH and Ed25519, each mapped to its NIST post-quantum replacement (ML-KEM, ML-DSA). **More than 1,500 npm downloads in its first month.**
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-quantumsafe-dark.svg"><img src="assets/terminal-quantumsafe-light.svg" width="100%" alt="quantumsafe finding an ECDH key exchange and recommending ML-KEM"></picture></p>
 
 <p>
   <a href="https://www.npmjs.com/package/quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/dt/quantumsafe?label=downloads&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="quantumsafe npm downloads" src="https://img.shields.io/npm/dt/quantumsafe?label=downloads&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
