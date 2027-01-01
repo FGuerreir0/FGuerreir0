@@ -23,12 +23,6 @@
 
 **Watch Claude Code work inside a 3D city built from your code.** A VS Code extension with **more than 1,000 downloads** on Open VSX.
 
-<p align="center">
-  <a href="https://fguerreir0.github.io/agentville/">
-    <img src="https://raw.githubusercontent.com/FGuerreir0/agentville/main/docs/media/christmas.gif" alt="The Christmas theme: a giant tree in the middle of the city, twinkling lights, snow falling over buildings outlined in fairy lights">
-  </a>
-</p>
-
 Folders become districts, files become buildings, and Claude walks the streets as it works. Your code never leaves your machine.
 
 <p>
@@ -82,8 +76,8 @@ RSA, ECDSA, ECDH and Ed25519, each mapped to its NIST post-quantum replacement (
 
 **Online courses in Portuguese for kids from age 6:** coding and music. Next.js, Supabase, Stripe.
 
-<p align="center">
-  <a href="https://www.ensinarmais.pt"><img src="assets/ensinarmais.png" width="420" alt="EnsinarMais: Aprender mais, um passo de cada vez. Programação e música, a partir dos 6 anos"></a>
+<p>
+  <a href="https://www.ensinarmais.pt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Visit%20ensinarmais.pt-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Visit ensinarmais.pt" src="https://img.shields.io/badge/Visit%20ensinarmais.pt-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
