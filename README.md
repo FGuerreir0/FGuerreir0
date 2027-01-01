@@ -1,10 +1,4 @@
-<h1 align="center">Fábio Guerreiro</h1>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" width="240" alt=""></picture></p>
-
-<p align="center">
-  <b>Full Stack Developer</b> · Lisbon, Portugal
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Fábio Guerreiro, Full Stack Developer, Lisbon"></picture></p>
 
 <p align="center">
   Five years shipping production software at <a href="https://tradingeconomics.com">Trading Economics</a>.<br>
@@ -35,17 +29,13 @@
   </a>
 </p>
 
-Folders become districts and files become buildings. Claude walks the streets as it reads, edits and runs commands, and its subagents head off on their own errands. Four themes (Midnight, Miami, Christmas, New Year), your own Claude Code agents in their colors, a chat beside the city, and your code never leaves your machine.
+Folders become districts, files become buildings, and Claude walks the streets as it works. Your code never leaves your machine.
 
 <p>
   <a href="https://marketplace.visualstudio.com/items?itemName=fguerreir0.agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/VS%20Code%20Marketplace-install-FAFAF8?style=for-the-badge&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Agentville on the VS Code Marketplace" src="https://img.shields.io/badge/VS%20Code%20Marketplace-install-0E0E0C?style=for-the-badge&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
-  <a href="https://open-vsx.org/extension/fguerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Agentville on Open VSX" src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=downloads&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Agentville downloads on Open VSX" src="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=downloads&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="https://fguerreir0.github.io/agentville/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/See%20it%20in%20action-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="See it in action" src="https://img.shields.io/badge/See%20it%20in%20action-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
-  <a href="https://github.com/FGuerreir0/agentville"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/FGuerreir0/agentville?label=stars&logo=github&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="GitHub stars" src="https://img.shields.io/github/stars/FGuerreir0/agentville?label=stars&logo=github&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
 </p>
-
-<sub>Free, for good. Pro (more themes, the close-up, the chat) is €0,99 once. [Install it from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=fguerreir0.agentville).</sub>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
 
@@ -56,16 +46,7 @@ Folders become districts and files become buildings. Claude walks the streets as
 
 **Stops your AI coding agent from installing npm packages that don't exist.**
 
-Agents invent package names, and attackers register them with a malicious `postinstall` (*slopsquatting*). ghostimport checks every name against the live registry before it's installed: as a CLI, a GitHub Action, a pre-commit hook, an MCP server or a Claude Code plugin.
-
-```console
-$ npx ghostimport
-
-  ✗ react-server-fetch  does not exist on npm
-    ↳ unregistered — anyone could claim this name with a malicious postinstall
-  ✗ axois  high risk
-    ↳ 1-2 chars from 'axios' — likely a typo
-```
+Agents invent package names and attackers register them (*slopsquatting*). ghostimport checks every name against the registry first: CLI, GitHub Action, MCP server or Claude Code plugin.
 
 <p>
   <a href="https://www.npmjs.com/package/ghostimport"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/dm/ghostimport?label=downloads&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="npm downloads per month" src="https://img.shields.io/npm/dm/ghostimport?label=downloads&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
@@ -73,7 +54,7 @@ $ npx ghostimport
   <a href="https://hackerone.com/lovable-vdp/thanks"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Credited%20by%20Lovable%20on%20HackerOne%20%C2%B7%202026-_?logo=hackerone&style=for-the-badge&color=D9B45A&labelColor=D9B45A&logoColor=0E0E0C"><img alt="Credited by Lovable on HackerOne, 2026" src="https://img.shields.io/badge/Credited%20by%20Lovable%20on%20HackerOne%20%C2%B7%202026-_?logo=hackerone&style=for-the-badge&color=6E5112&labelColor=6E5112&logoColor=FAFAF8"></picture></a>
 </p>
 
-> **It already found a real one.** Lovable's project template imported `lovable-agent-playwright-config`, a package nobody had published, in **404 public repos**. I reported it privately and Lovable reserved the name 16 days later. [Field report →](https://fguerreir0.github.io/ghostimport/research/)
+> **It found a real one:** an unpublished package imported by **404 public repos** built from Lovable's template. [Field report →](https://fguerreir0.github.io/ghostimport/research/)
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
 
@@ -84,19 +65,10 @@ $ npx ghostimport
 
 **Finds the cryptography in your code that quantum computers will break, and tells you what to move to.**
 
-RSA, ECDSA, ECDH, Ed25519 and Diffie-Hellman all fall to a large enough quantum computer, and traffic recorded today can be decrypted later. quantumsafe points each finding to the NIST post-quantum replacements (ML-KEM, ML-DSA, SLH-DSA), with zero runtime dependencies: as a CLI, a GitHub Action, an MCP server or a Claude Code plugin.
-
-```console
-$ npx quantumsafe
-
-# HIGH    key exchange and encryption: harvest now, decrypt later
-
-src/auth.ts:6:24: ECDH key exchange (crypto.createECDH)
-    → Move to ML-KEM-768, ideally as the hybrid X25519MLKEM768
-```
+RSA, ECDSA, ECDH and Ed25519, each mapped to its NIST post-quantum replacement (ML-KEM, ML-DSA). **More than 1,500 npm downloads in its first month.**
 
 <p>
-  <a href="https://www.npmjs.com/package/quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/v/quantumsafe?label=npm&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="quantumsafe on npm" src="https://img.shields.io/npm/v/quantumsafe?label=npm&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
+  <a href="https://www.npmjs.com/package/quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/dt/quantumsafe?label=downloads&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="quantumsafe npm downloads" src="https://img.shields.io/npm/dt/quantumsafe?label=downloads&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="https://fguerreir0.github.io/quantumsafe/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Why%20it%20matters%20now-_?style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="Why it matters now" src="https://img.shields.io/badge/Why%20it%20matters%20now-_?style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
   <a href="https://github.com/FGuerreir0/quantumsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/FGuerreir0/quantumsafe?label=stars&logo=github&style=for-the-badge&color=FAFAF8&labelColor=FAFAF8&logoColor=0E0E0C"><img alt="GitHub stars" src="https://img.shields.io/github/stars/FGuerreir0/quantumsafe?label=stars&logo=github&style=for-the-badge&color=0E0E0C&labelColor=0E0E0C&logoColor=FAFAF8"></picture></a>
 </p>
@@ -108,10 +80,10 @@ src/auth.ts:6:24: ECDH key exchange (crypto.createECDH)
   EnsinarMais
 </h2>
 
-**Online courses in Portuguese, from age 6:** coding in three levels, from blocks to full web apps, and music. Built with Next.js, TypeScript, Supabase and Stripe.
+**Online courses in Portuguese for kids from age 6:** coding and music. Next.js, Supabase, Stripe.
 
 <p align="center">
-  <a href="https://www.ensinarmais.pt"><img src="assets/ensinarmais.png" width="560" alt="EnsinarMais: Aprender mais, um passo de cada vez. Programação e música, a partir dos 6 anos"></a>
+  <a href="https://www.ensinarmais.pt"><img src="assets/ensinarmais.png" width="420" alt="EnsinarMais: Aprender mais, um passo de cada vez. Programação e música, a partir dos 6 anos"></a>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture></p>
