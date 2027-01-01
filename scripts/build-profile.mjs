@@ -177,7 +177,6 @@ ${loop('near', tile(near, nearWins, t.near))}
 <text x="400" y="78" text-anchor="middle" font-family="${SANS}" font-size="38" font-weight="700" fill="${t.text}">Fábio Guerreiro</text>
 <rect x="312" y="94" width="176" height="1" fill="url(#g)"/>
 <text x="400" y="120" text-anchor="middle" font-family="${SANS}" font-size="15" letter-spacing="2" fill="${t.sub}">FULL STACK DEVELOPER · LISBON</text>
-<text x="786" y="22" text-anchor="end" font-family="${SANS}" font-size="10" fill="${t.sub}" opacity=".8">one building per repo · lit windows = commits this month · ${updated}</text>
 </svg>`;
 }
 
