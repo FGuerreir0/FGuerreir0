@@ -19,9 +19,9 @@
 ### Now
 
 <!-- now:start -->
-- **Latest release:** [Agentville 1.2.0](https://open-vsx.org/extension/fguerreir0/agentville), 5 days ago
-- **Busiest repo this week:** [quantumsafe](https://github.com/FGuerreir0/quantumsafe), 5 commits
-- **Last push:** [Portfolio.V3](https://github.com/FGuerreir0/Portfolio.V3), 3 days ago
+- **Latest release:** [Agentville 1.2.0](https://open-vsx.org/extension/fguerreir0/agentville), 6 days ago
+- **Busiest repo this week:** [agentville](https://github.com/FGuerreir0/agentville), 1 commit
+- **Last push:** [Portfolio.V3](https://github.com/FGuerreir0/Portfolio.V3), 4 days ago
 
 <sub>Updated daily by a GitHub Action.</sub>
 <!-- now:end -->
